@@ -28,3 +28,32 @@ Happy modeling!
 [0m20:30:56.886648 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A4643C6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A4643FF50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025A3E6DDD10>]}
 [0m20:30:56.887648 [debug] [MainThread]: Flushing usage events
 [0m20:30:57.535712 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:40:48.578340 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D986F55850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D986F56710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D9826826D0>]}
+
+
+============================== 13:40:48.597631 | 842118f0-518e-44ad-bb67-656c2cc9c7dc ==============================
+[0m13:40:48.597631 [info ] [MainThread]: Running with dbt=1.11.7
+[0m13:40:48.601619 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\angst\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init astro_dbt', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:40:48.721987 [debug] [MainThread]: Starter project path: C:\Users\angst\AppData\Local\pypoetry\Cache\virtualenvs\test-task-LvXGeYmR-py3.11\Lib\site-packages\dbt\include\starter_project
+[0m13:40:48.801423 [info ] [MainThread]: 
+Your new dbt project "astro_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:40:48.807105 [info ] [MainThread]: Setting up your profile.
+[0m13:42:05.999973 [info ] [MainThread]: No sample profile found for clickhouse.
+[0m13:42:06.001943 [debug] [MainThread]: Command `dbt init` succeeded at 13:42:06.001943 after 77.65 seconds
+[0m13:42:06.002942 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D986EF2CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D982E95150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002D986FF3A50>]}
+[0m13:42:06.003984 [debug] [MainThread]: Flushing usage events
+[0m13:42:06.725362 [debug] [MainThread]: An error was encountered while trying to flush usage events
